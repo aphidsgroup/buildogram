@@ -26,7 +26,7 @@ export default function SiteLayoutClient({ children }) {
   return (
     <>
       {!isDashboard && <Navbar />}
-      <main>
+      <main id="main-content" tabIndex={-1}>
         {children}
       </main>
       {!isDashboard && <Footer />}
